@@ -1,5 +1,16 @@
 {
     "links": {
+        "6b0d817274f43": {
+            "date": "2026-11-30",
+            "id": "6b0d817274f43",
+            "name": "Upto 500 Spins",
+            "game": "Coin Master",
+            "type": "spins",
+            "number": 500,
+            "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiJkZTE4YzFlMy1lZWQ3LTQ5NWQtODY3Ni01NTA4YTNhNzU4NzYiLCJleHAiOm51bGx9.QShK89BivVXah3EovJ7ISUnhDrgBg_ZlFoHShb3B0FMfSq3sMMRDH53vmP9NQOfh7tcFDdBNGldkQtuqBVDNCQ",
+            "views": 0,
+            "time": 1796047218
+        },
         "6b0d6c65bfce8": {
             "date": "2026-11-30",
             "id": "6b0d6c65bfce8",
@@ -626,17 +637,6 @@
             "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiJhNDI4MmRlNi01MTdhLTQzYzQtYjM0YS03MWI1MDdlMjM4NGIiLCJleHAiOm51bGx9.uguFldfsYXgDhkK8oSEBtU7CpAcNoBO5WPRg39wM9xJct2m_wpOgp9LgoD8ZoXXb7kYhKGoAwFE_tSwIGQVMDA",
             "views": 0,
             "time": 1795791612
-        },
-        "6b098607c6ce0": {
-            "date": "2026-11-27",
-            "id": "6b098607c6ce0",
-            "name": "Random Bonus Rewards",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 0,
-            "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiI0OTE2N2EwNC02ZDVhLTRiYmQtYjQ2Zi1lNDEwYjA1YTEzMmIiLCJleHAiOm51bGx9.9pjN7OMKLsH7ryzSVEUk0d1n1E5OgTuRtCyD4_Ic-8Yucaej_04xcBLJkFO-Vo15nDrF8LUF2zBB0OgL-gPyAA",
-            "views": 0,
-            "time": 1795786247
         }
     }
 }
