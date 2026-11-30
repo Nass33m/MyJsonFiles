@@ -1,5 +1,27 @@
 {
     "links": {
+        "6b0d889fb7f3b": {
+            "id": "6b0d889fb7f3b",
+            "date": "2026-11-30",
+            "name": "CM Board Adventure Bonus",
+            "game": "CM Board Adventure",
+            "type": "energy",
+            "number": 0,
+            "url": "https://d10xl.com/boardadventure/pCse7",
+            "views": 0,
+            "time": 1796049055
+        },
+        "6b0d887749b50": {
+            "id": "6b0d887749b50",
+            "date": "2026-11-30",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 20,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/X8V3VbfG_FCB",
+            "views": 0,
+            "time": 1796049015
+        },
         "6b0d6c50b7517": {
             "id": "6b0d6c50b7517",
             "date": "2026-11-30",
