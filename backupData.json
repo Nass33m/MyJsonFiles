@@ -1,5 +1,16 @@
 {
     "links": {
+        "6b0eb6c68de9a": {
+            "date": "2026-12-01",
+            "id": "6b0eb6c68de9a",
+            "name": "100 Spins",
+            "game": "Coin Master",
+            "type": "spins",
+            "number": 100,
+            "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiI2NGJiNzA5NS1lYzEyLTRhNjMtYmUzNy1kYzlmNzI2MTYwMzIiLCJleHAiOm51bGx9.Il9mQ9qOmI7eWtcA1zOzbyiZ-bvO-Yx5BNENh1U5NBG6zVIGew0bPkjiQMXSldsM-eM05C61S4nNMpT_xUvbDg",
+            "views": 0,
+            "time": 1796126406
+        },
         "6b0e8598a2ce4": {
             "date": "2026-12-01",
             "id": "6b0e8598a2ce4",
@@ -472,39 +483,6 @@
             "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiJiZTk1YWNkZi1iYTdlLTQyYmItOTllYy1jODRkOTE0Yzg3ODUiLCJleHAiOm51bGx9.JUo7cNRbSOdSqlm1fdiWoJuBXnSWcd945_ig4ClHiZt9ndSQ9N3HNl_XBnDGqydPVEobct11TWWXlfHr3f9jBw",
             "views": 0,
             "time": 1795890274
-        },
-        "6b0abb50a7cf9": {
-            "date": "2026-11-28",
-            "id": "6b0abb50a7cf9",
-            "name": "100 Spins",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 100,
-            "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiIyMWU1ZjM3NS1hMDM1LTRkY2EtYjVjMi00NTU3NjI5M2Q3MTciLCJleHAiOm51bGx9.x-lTfuM-B2WHANZ4FI8cy4YzDtC9pYVtWZOuZ0IUeb71oXKx8UKDib-FQsVXgOSUegXpx1x0aD-Xi_vLLjQhDw",
-            "views": 0,
-            "time": 1795865424
-        },
-        "6b0aad431a0c9": {
-            "date": "2026-11-28",
-            "id": "6b0aad431a0c9",
-            "name": "Upto 500 Spins",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 500,
-            "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiI3NWMwY2NmNy0zNjcxLTQ0OWUtOGNmMy0xYjA2MTc1NDAzN2MiLCJleHAiOm51bGx9.kY9gLGAUe1TaiC2Y_Ez3zTN_d1YHeeDQts_NzWyNZ2IueO7dwpm1WPmKWCsyL7nZWIWc8Le2dAKmQu_tgYs-Aw",
-            "views": 0,
-            "time": 1795861827
-        },
-        "6b0aa64bcb26e": {
-            "date": "2026-11-28",
-            "id": "6b0aa64bcb26e",
-            "name": "Upto 500 Spins",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 500,
-            "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiJiYjAxOTRmNC1iMzExLTRjNGUtYjNlMy04ZTViMGIxMzJmMTIiLCJleHAiOm51bGx9.vZG3O-3ccnFhnnIg-gNoBmrPZcIdEJS1zI-UHSlvmk3L41cy13yc2QFMTSqCo_r6NkwJuKROZHz0-tG5uu3IDg",
-            "views": 0,
-            "time": 1795860043
         }
     }
 }
