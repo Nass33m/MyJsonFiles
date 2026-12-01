@@ -1,5 +1,16 @@
 {
     "links": {
+        "6b0e8598a2ce4": {
+            "date": "2026-12-01",
+            "id": "6b0e8598a2ce4",
+            "name": "Upto 500 Spins",
+            "game": "Coin Master",
+            "type": "spins",
+            "number": 500,
+            "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiI5ZGU5NTJkYS0zMjY2LTRlNDgtODYwNS01MjkwOGVmNjYwYTQiLCJleHAiOm51bGx9.--ugQfG5xagov2zaRq7Fl2751j_EZep3KrIIYesHZ51ViZPNTCV-4yXyf0R8LMTSauubW4F2o0hAnz1JCNOIBA",
+            "views": 0,
+            "time": 1796113816
+        },
         "6b0e7085e19e4": {
             "date": "2026-12-01",
             "id": "6b0e7085e19e4",
@@ -494,61 +505,6 @@
             "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiJiYjAxOTRmNC1iMzExLTRjNGUtYjNlMy04ZTViMGIxMzJmMTIiLCJleHAiOm51bGx9.vZG3O-3ccnFhnnIg-gNoBmrPZcIdEJS1zI-UHSlvmk3L41cy13yc2QFMTSqCo_r6NkwJuKROZHz0-tG5uu3IDg",
             "views": 0,
             "time": 1795860043
-        },
-        "6b0a832293e8e": {
-            "date": "2026-11-28",
-            "id": "6b0a832293e8e",
-            "name": "50 spins",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 50,
-            "url": "https:\/\/coinmaster.onelink.me\/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_FCBKINCWq_20261128&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=FCB&af_ad=lm.facebook.com",
-            "views": 0,
-            "time": 1795851046
-        },
-        "6b0a832293e2d": {
-            "date": "2026-11-28",
-            "id": "6b0a832293e2d",
-            "name": "50 spins",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 50,
-            "url": "https:\/\/coinmaster.onelink.me\/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_FCBYhbtdR_20261128&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=FCB&af_ad=lm.facebook.com",
-            "views": 0,
-            "time": 1795851045
-        },
-        "6b0a832293dc6": {
-            "date": "2026-11-28",
-            "id": "6b0a832293dc6",
-            "name": "50 spins",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 50,
-            "url": "https:\/\/coinmaster.onelink.me\/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_INSqsPYFe_20261128&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=INS&af_ad=l.instagram.com",
-            "views": 0,
-            "time": 1795851044
-        },
-        "6b0a832293d30": {
-            "date": "2026-11-28",
-            "id": "6b0a832293d30",
-            "name": "50 spins",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 50,
-            "url": "https:\/\/coinmaster.onelink.me\/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_TWIeNIzeN_20261128&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=TWI&af_ad=t.co",
-            "views": 0,
-            "time": 1795851043
-        },
-        "6b0a832293b09": {
-            "date": "2026-11-28",
-            "id": "6b0a832293b09",
-            "name": "300 spins",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 300,
-            "url": "https:\/\/coinmaster.onelink.me\/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_CHATBjqGZts_20261128&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=CHATB&af_ad=levvvel.com",
-            "views": 0,
-            "time": 1795851042
         }
     }
 }
