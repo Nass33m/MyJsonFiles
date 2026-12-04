@@ -1,5 +1,38 @@
 {
     "links": {
+        "6b12b274df9fe": {
+            "id": "6b12b274df9fe",
+            "date": "2026-12-04",
+            "name": "Bingo Blitz Bonus",
+            "game": "Bingo Blitz",
+            "type": "other",
+            "number": 10,
+            "url": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=763148e52aabee19bc6d58ffbbf418dbd56c304f64bdda2fd385163821df1fe1",
+            "views": 0,
+            "time": 1796387444
+        },
+        "6b129fa5d7a687.39800576": {
+            "id": "6b129fa5d7a687.39800576",
+            "date": "2026-12-04",
+            "name": "Family Island Bonus",
+            "game": "Family Island",
+            "type": "energy",
+            "number": 0,
+            "url": "https://thefamilyisland.com/48UoIuD",
+            "views": 0,
+            "time": 1796382630
+        },
+        "6b129fa5966d24.83644943": {
+            "id": "6b129fa5966d24.83644943",
+            "date": "2026-12-04",
+            "name": "Family Island Bonus",
+            "game": "Family Island",
+            "type": "energy",
+            "number": 0,
+            "url": "https://thefamilyisland.com/49oPU4L",
+            "views": 0,
+            "time": 1796382629
+        },
         "6b11dafdd775c": {
             "id": "6b11dafdd775c",
             "date": "2026-12-03",
@@ -439,237 +472,6 @@
             "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/gdJYPIPu_FCB",
             "views": 0,
             "time": 1796207433
-        },
-        "6b0f37dc0eacc": {
-            "id": "6b0f37dc0eacc",
-            "date": "2026-12-01",
-            "name": "Piggy Go Bonus",
-            "game": "Piggy Go",
-            "type": "dice",
-            "number": 10,
-            "url": "https://piggygo-jy.forevernine.com/fanpage?code=JFB72KAC&channel=4",
-            "views": 0,
-            "time": 1796159452
-        },
-        "6b0f37c695ce6": {
-            "id": "6b0f37c695ce6",
-            "date": "2026-12-01",
-            "name": "Match Masters Bonus",
-            "game": "Match Masters",
-            "type": "mat masters",
-            "number": 0,
-            "url": "https://launch.matchmasters.com/l/p/2A3tDo_eGPc",
-            "views": 0,
-            "time": 1796159430
-        },
-        "6b0f37c3c7a69": {
-            "id": "6b0f37c3c7a69",
-            "date": "2026-12-01",
-            "name": "Dice Dreams Bonus",
-            "game": "Dice Dreams",
-            "type": "dice",
-            "number": 50,
-            "url": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_011226vvq",
-            "views": 0,
-            "time": 1796159427
-        },
-        "6b0f37beb093f": {
-            "id": "6b0f37beb093f",
-            "date": "2026-12-01",
-            "name": "Travel Town Bonus",
-            "game": "Travel Town",
-            "type": "energy",
-            "number": 20,
-            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/93VoHhhy_WA",
-            "views": 0,
-            "time": 1796159422
-        },
-        "6b0eff7d7471b": {
-            "id": "6b0eff7d7471b",
-            "date": "2026-12-01",
-            "name": "Travel Town Bonus",
-            "game": "Travel Town",
-            "type": "energy",
-            "number": 20,
-            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/Hs7WRayP_WA",
-            "views": 0,
-            "time": 1796145021
-        },
-        "6b0ef1751ae553.59400568": {
-            "id": "6b0ef1751ae553.59400568",
-            "date": "2026-12-01",
-            "name": "Family Island Bonus",
-            "game": "Family Island",
-            "type": "energy",
-            "number": 0,
-            "url": "https://thefamilyisland.com/3Xdx0uZ",
-            "views": 0,
-            "time": 1796141429
-        },
-        "6b0ef174c19350.59150228": {
-            "id": "6b0ef174c19350.59150228",
-            "date": "2026-12-01",
-            "name": "Family Island Bonus",
-            "game": "Family Island",
-            "type": "energy",
-            "number": 0,
-            "url": "https://familyisland.onelink.me/wjlA?c=gr_20261130_jylnq6",
-            "views": 0,
-            "time": 1796141428
-        },
-        "6b0eda1ed945a": {
-            "id": "6b0eda1ed945a",
-            "date": "2026-12-01",
-            "name": "Travel Town Bonus",
-            "game": "Travel Town",
-            "type": "energy",
-            "number": 10,
-            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/6FBytNte_TWI",
-            "views": 0,
-            "time": 1796135454
-        },
-        "6b0ebe06e0d35": {
-            "id": "6b0ebe06e0d35",
-            "date": "2026-12-01",
-            "name": "Match Masters Bonus",
-            "game": "Match Masters",
-            "type": "mat masters",
-            "number": 0,
-            "url": "https://launch.matchmasters.com/l/p/gm7irehn48M",
-            "views": 0,
-            "time": 1796128262
-        },
-        "6b0ebe020bb2c": {
-            "id": "6b0ebe020bb2c",
-            "date": "2026-12-01",
-            "name": "Bingo Blitz Bonus",
-            "game": "Bingo Blitz",
-            "type": "other",
-            "number": 10,
-            "url": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=a0c85ee2c3f0739a8ba0c21fbe499eaf6e4823cf474ef0cf4951dd41bf81616d",
-            "views": 0,
-            "time": 1796128258
-        },
-        "6b0ebdff95c38": {
-            "id": "6b0ebdff95c38",
-            "date": "2026-12-01",
-            "name": "Travel Town Bonus",
-            "game": "Travel Town",
-            "type": "energy",
-            "number": 20,
-            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/hzo9qi2p_WA",
-            "views": 0,
-            "time": 1796128255
-        },
-        "6b0eab2d612e74.28114051": {
-            "id": "6b0eab2d612e74.28114051",
-            "date": "2026-12-01",
-            "name": "Family Island Bonus",
-            "game": "Family Island",
-            "type": "energy",
-            "number": 0,
-            "url": "https://familyisland.onelink.me/wjlA?c=gr_20261124_qkeswz",
-            "views": 0,
-            "time": 1796123440
-        },
-        "6b0eab2bdf2cb7.16387819": {
-            "id": "6b0eab2bdf2cb7.16387819",
-            "date": "2026-12-01",
-            "name": "Family Island Bonus",
-            "game": "Family Island",
-            "type": "energy",
-            "number": 0,
-            "url": "https://thefamilyisland.com/3UpDKFf",
-            "views": 0,
-            "time": 1796123439
-        },
-        "6b0eab2b9aa954.61444059": {
-            "id": "6b0eab2b9aa954.61444059",
-            "date": "2026-12-01",
-            "name": "Family Island Bonus",
-            "game": "Family Island",
-            "type": "energy",
-            "number": 0,
-            "url": "https://familyisland.onelink.me/wjlA?c=gr_20261124_pyylt4",
-            "views": 0,
-            "time": 1796123438
-        },
-        "6b0eab2b59fa41.06964027": {
-            "id": "6b0eab2b59fa41.06964027",
-            "date": "2026-12-01",
-            "name": "Family Island Bonus",
-            "game": "Family Island",
-            "type": "energy",
-            "number": 0,
-            "url": "https://thefamilyisland.com/4kJBDqd",
-            "views": 0,
-            "time": 1796123437
-        },
-        "6b0eab2ad2e743.77593051": {
-            "id": "6b0eab2ad2e743.77593051",
-            "date": "2026-12-01",
-            "name": "Family Island Bonus",
-            "game": "Family Island",
-            "type": "energy",
-            "number": 0,
-            "url": "https://thefamilyisland.com/4t0IDkL",
-            "views": 0,
-            "time": 1796123436
-        },
-        "6b0eab2a973798.66883086": {
-            "id": "6b0eab2a973798.66883086",
-            "date": "2026-12-01",
-            "name": "Family Island Bonus",
-            "game": "Family Island",
-            "type": "energy",
-            "number": 0,
-            "url": "https://thefamilyisland.com/4kdag81",
-            "views": 0,
-            "time": 1796123435
-        },
-        "6b0eab2a529376.77593421": {
-            "id": "6b0eab2a529376.77593421",
-            "date": "2026-12-01",
-            "name": "Family Island Bonus",
-            "game": "Family Island",
-            "type": "energy",
-            "number": 0,
-            "url": "https://thefamilyisland.com/4eXApUS",
-            "views": 0,
-            "time": 1796123434
-        },
-        "6b0eab29e023f7.88900708": {
-            "id": "6b0eab29e023f7.88900708",
-            "date": "2026-12-01",
-            "name": "Family Island Bonus",
-            "game": "Family Island",
-            "type": "energy",
-            "number": 0,
-            "url": "https://thefamilyisland.com/4taDaIp",
-            "views": 0,
-            "time": 1796123433
-        },
-        "6b0ea1ddec346": {
-            "id": "6b0ea1ddec346",
-            "date": "2026-12-01",
-            "name": "CM Board Adventure Bonus",
-            "game": "CM Board Adventure",
-            "type": "energy",
-            "number": 0,
-            "url": "https://d10xl.com/boardadventure/0EXd7",
-            "views": 0,
-            "time": 1796121053
-        },
-        "6b0ea1d5ba36c": {
-            "id": "6b0ea1d5ba36c",
-            "date": "2026-12-01",
-            "name": "Monopoly Go Bonus",
-            "game": "Monopoly Go",
-            "type": "dice",
-            "number": 75,
-            "url": "https://mply.io/YrIbkJABNKg",
-            "views": 0,
-            "time": 1796121045
         }
     }
 }
