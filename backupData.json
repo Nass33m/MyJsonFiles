@@ -1,5 +1,16 @@
 {
     "links": {
+        "6b12ab728b639": {
+            "date": "2026-12-04",
+            "id": "6b12ab728b639",
+            "name": "Upto 500 Spins",
+            "game": "Coin Master",
+            "type": "spins",
+            "number": 500,
+            "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiI3YzY0MmI4My02OGM3LTQ2YWYtOTNkNi0yZjM1NWYxNGYyMWQiLCJleHAiOm51bGx9.gKgAMOqBPRXPET6OLm53W1cC581_54WOyuTeuc5rSgkycMwBuuBNN4a-kQfN0QGJiOFfU_e4MbUXL6C0gJiSDg",
+            "views": 0,
+            "time": 1796385650
+        },
         "6b12651f0d9ad": {
             "date": "2026-12-04",
             "id": "6b12651f0d9ad",
@@ -329,28 +340,6 @@
             "url": "https:\/\/coinmaster.onelink.me\/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_EMAILTSQpod_20261130&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=EMAIL&af_ad=levvvel.com",
             "views": 0,
             "time": 1796135423
-        },
-        "6b0eb6c68de9a": {
-            "date": "2026-12-01",
-            "id": "6b0eb6c68de9a",
-            "name": "100 Spins",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 100,
-            "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiI2NGJiNzA5NS1lYzEyLTRhNjMtYmUzNy1kYzlmNzI2MTYwMzIiLCJleHAiOm51bGx9.Il9mQ9qOmI7eWtcA1zOzbyiZ-bvO-Yx5BNENh1U5NBG6zVIGew0bPkjiQMXSldsM-eM05C61S4nNMpT_xUvbDg",
-            "views": 0,
-            "time": 1796126406
-        },
-        "6b0e8598a2ce4": {
-            "date": "2026-12-01",
-            "id": "6b0e8598a2ce4",
-            "name": "Upto 500 Spins",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 500,
-            "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiI5ZGU5NTJkYS0zMjY2LTRlNDgtODYwNS01MjkwOGVmNjYwYTQiLCJleHAiOm51bGx9.--ugQfG5xagov2zaRq7Fl2751j_EZep3KrIIYesHZ51ViZPNTCV-4yXyf0R8LMTSauubW4F2o0hAnz1JCNOIBA",
-            "views": 0,
-            "time": 1796113816
         }
     }
 }
