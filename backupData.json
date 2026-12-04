@@ -1,5 +1,16 @@
 {
     "links": {
+        "6b12651d068c2": {
+            "date": "2026-12-04",
+            "id": "6b12651d068c2",
+            "name": "150 Spins",
+            "game": "Coin Master",
+            "type": "spins",
+            "number": 150,
+            "url": "https:\/\/coinmaster.onelink.me\/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_FCBopbiLF_20261204&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=FCB&af_ad=lm.facebook.com",
+            "views": 0,
+            "time": 1796367646
+        },
         "6b125df359939": {
             "date": "2026-12-04",
             "id": "6b125df359939",
@@ -318,28 +329,6 @@
             "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiI5ZGU5NTJkYS0zMjY2LTRlNDgtODYwNS01MjkwOGVmNjYwYTQiLCJleHAiOm51bGx9.--ugQfG5xagov2zaRq7Fl2751j_EZep3KrIIYesHZ51ViZPNTCV-4yXyf0R8LMTSauubW4F2o0hAnz1JCNOIBA",
             "views": 0,
             "time": 1796113816
-        },
-        "6b0e7085e19e4": {
-            "date": "2026-12-01",
-            "id": "6b0e7085e19e4",
-            "name": "150 Spins",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 150,
-            "url": "https:\/\/coinmaster.onelink.me\/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_CHATBBLwgGE_20261201&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=CHATB&af_ad=levvvel.com",
-            "views": 0,
-            "time": 1796108422
-        },
-        "6b0e7085e18e2": {
-            "date": "2026-12-01",
-            "id": "6b0e7085e18e2",
-            "name": "25 Spins",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 25,
-            "url": "https:\/\/coinmaster.onelink.me\/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_EMAILKxlJQP_20261130&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=EMAIL&af_ad=levvvel.com",
-            "views": 0,
-            "time": 1796108421
         }
     }
 }
