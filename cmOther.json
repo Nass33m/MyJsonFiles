@@ -1,5 +1,49 @@
 {
     "links": {
+        "6b16c3352ddd6": {
+            "id": "6b16c3352ddd6",
+            "date": "2026-12-07",
+            "name": "CM Board Adventure Bonus",
+            "game": "CM Board Adventure",
+            "type": "energy",
+            "number": 0,
+            "url": "https://d10xl.com/boardadventure/VuZGU",
+            "views": 0,
+            "time": 1796653877
+        },
+        "6b16c3197dadf": {
+            "id": "6b16c3197dadf",
+            "date": "2026-12-07",
+            "name": "Match Masters Bonus",
+            "game": "Match Masters",
+            "type": "mat masters",
+            "number": 0,
+            "url": "https://launch.matchmasters.com/l/p/tZiuL3Wy84c",
+            "views": 0,
+            "time": 1796653849
+        },
+        "6b16c3130a330": {
+            "id": "6b16c3130a330",
+            "date": "2026-12-07",
+            "name": "Bingo Blitz Bonus",
+            "game": "Bingo Blitz",
+            "type": "other",
+            "number": 10,
+            "url": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=8ae2c1e862a76d4ea58577b514890e97c9e7a109f5fca24bd9ea121f963e2488",
+            "views": 0,
+            "time": 1796653843
+        },
+        "6b16c3108905a": {
+            "id": "6b16c3108905a",
+            "date": "2026-12-07",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 20,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/VM074ISJ_WA",
+            "views": 0,
+            "time": 1796653840
+        },
         "6b16a70723277": {
             "id": "6b16a70723277",
             "date": "2026-12-07",
