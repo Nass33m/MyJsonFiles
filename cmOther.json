@@ -1,5 +1,27 @@
 {
     "links": {
+        "6b1c093880b65": {
+            "id": "6b1c093880b65",
+            "date": "2026-12-11",
+            "name": "Piggy Go Bonus",
+            "game": "Piggy Go",
+            "type": "dice",
+            "number": 10,
+            "url": "https://piggygo-jy.forevernine.com/fanpage?code=PRK9S0D9&channel=1",
+            "views": 0,
+            "time": 1796999480
+        },
+        "6b1c091c02728": {
+            "id": "6b1c091c02728",
+            "date": "2026-12-11",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 10,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/jyPQu91m_TWI",
+            "views": 0,
+            "time": 1796999452
+        },
         "6b1becfcdcf59": {
             "id": "6b1becfcdcf59",
             "date": "2026-12-11",
