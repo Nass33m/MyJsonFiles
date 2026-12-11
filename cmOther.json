@@ -1,5 +1,38 @@
 {
     "links": {
+        "6b1c66be86a65": {
+            "id": "6b1c66be86a65",
+            "date": "2026-12-11",
+            "name": "Match Masters Bonus",
+            "game": "Match Masters",
+            "type": "mat masters",
+            "number": 0,
+            "url": "https://launch.matchmasters.com/l/p/xUDv5BPSOz4",
+            "views": 0,
+            "time": 1797023422
+        },
+        "6b1c66bc1bd5d": {
+            "id": "6b1c66bc1bd5d",
+            "date": "2026-12-11",
+            "name": "Dice Dreams Bonus",
+            "game": "Dice Dreams",
+            "type": "dice",
+            "number": 50,
+            "url": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_111226bbp",
+            "views": 0,
+            "time": 1797023420
+        },
+        "6b1c66b731ed2": {
+            "id": "6b1c66b731ed2",
+            "date": "2026-12-11",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 20,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/bySMBbUj_WA",
+            "views": 0,
+            "time": 1797023415
+        },
         "6b1c093880b65": {
             "id": "6b1c093880b65",
             "date": "2026-12-11",
