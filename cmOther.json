@@ -1,5 +1,49 @@
 {
     "links": {
+        "6b1f09f9a385a": {
+            "id": "6b1f09f9a385a",
+            "date": "2026-12-13",
+            "name": "Piggy Go Bonus",
+            "game": "Piggy Go",
+            "type": "dice",
+            "number": 10,
+            "url": "https://piggygo-jy.forevernine.com/fanpage?code=820K3IEZ&channel=4",
+            "views": 0,
+            "time": 1797196281
+        },
+        "6b1f09e3e4ea7": {
+            "id": "6b1f09e3e4ea7",
+            "date": "2026-12-13",
+            "name": "Match Masters Bonus",
+            "game": "Match Masters",
+            "type": "mat masters",
+            "number": 0,
+            "url": "https://launch.matchmasters.com/l/p/AdBmAfbMhJQ",
+            "views": 0,
+            "time": 1797196259
+        },
+        "6b1f09e175f05": {
+            "id": "6b1f09e175f05",
+            "date": "2026-12-13",
+            "name": "Dice Dreams Bonus",
+            "game": "Dice Dreams",
+            "type": "dice",
+            "number": 50,
+            "url": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_131226vvc",
+            "views": 0,
+            "time": 1797196257
+        },
+        "6b1f09dc18522": {
+            "id": "6b1f09dc18522",
+            "date": "2026-12-13",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 20,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/quL9B4Le_WA",
+            "views": 0,
+            "time": 1797196252
+        },
         "6b1ed199d3557": {
             "id": "6b1ed199d3557",
             "date": "2026-12-13",
