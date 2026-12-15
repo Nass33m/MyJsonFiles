@@ -1,5 +1,27 @@
 {
     "links": {
+        "6b214f0d8d631": {
+            "id": "6b214f0d8d631",
+            "date": "2026-12-15",
+            "name": "Match Masters Bonus",
+            "game": "Match Masters",
+            "type": "mat masters",
+            "number": 0,
+            "url": "https://launch.matchmasters.com/l/p/gYIskiLxvME",
+            "views": 0,
+            "time": 1797345037
+        },
+        "6b214f0640b0b": {
+            "id": "6b214f0640b0b",
+            "date": "2026-12-15",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 15,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/J8PzmMVb_INS",
+            "views": 0,
+            "time": 1797345030
+        },
         "6b2132f19e3a4": {
             "id": "6b2132f19e3a4",
             "date": "2026-12-15",
