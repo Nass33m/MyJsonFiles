@@ -1,5 +1,60 @@
 {
     "links": {
+        "6b291be14afbf": {
+            "id": "6b291be14afbf",
+            "date": "2026-12-21",
+            "name": "Bingo Blitz Bonus",
+            "game": "Bingo Blitz",
+            "type": "other",
+            "number": 10,
+            "url": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=771206615248a9de68053ef7662372b48ac85738ec1d41e8004f558bd9c573e0",
+            "views": 0,
+            "time": 1797856225
+        },
+        "6b291bded75d0": {
+            "id": "6b291bded75d0",
+            "date": "2026-12-21",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 20,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/MNrW8qqq_TWI",
+            "views": 0,
+            "time": 1797856222
+        },
+        "6b290933513b46.39729070": {
+            "id": "6b290933513b46.39729070",
+            "date": "2026-12-21",
+            "name": "Family Island Bonus",
+            "game": "Family Island",
+            "type": "energy",
+            "number": 0,
+            "url": "https://thefamilyisland.com/4jKHN8W",
+            "views": 0,
+            "time": 1797851444
+        },
+        "6b29093311d2c3.20965884": {
+            "id": "6b29093311d2c3.20965884",
+            "date": "2026-12-21",
+            "name": "Family Island Bonus",
+            "game": "Family Island",
+            "type": "energy",
+            "number": 0,
+            "url": "https://thefamilyisland.com/4kkIeH1",
+            "views": 0,
+            "time": 1797851443
+        },
+        "6b290932b6b210.06762363": {
+            "id": "6b290932b6b210.06762363",
+            "date": "2026-12-21",
+            "name": "Family Island Bonus",
+            "game": "Family Island",
+            "type": "energy",
+            "number": 0,
+            "url": "https://thefamilyisland.com/4jZEwkR",
+            "views": 0,
+            "time": 1797851442
+        },
         "6b28fffc2941e": {
             "id": "6b28fffc2941e",
             "date": "2026-12-21",
