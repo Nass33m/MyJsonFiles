@@ -1,5 +1,49 @@
 {
     "links": {
+        "6b2c38de6a455": {
+            "id": "6b2c38de6a455",
+            "date": "2026-12-23",
+            "name": "Piggy Go Bonus",
+            "game": "Piggy Go",
+            "type": "dice",
+            "number": 10,
+            "url": "https://piggygo-jy.forevernine.com/fanpage?code=ZY05P8XV&channel=4",
+            "views": 0,
+            "time": 1798060254
+        },
+        "6b2c38dc05214": {
+            "id": "6b2c38dc05214",
+            "date": "2026-12-23",
+            "name": "Monopoly Go Bonus",
+            "game": "Monopoly Go",
+            "type": "dice",
+            "number": 100,
+            "url": "https://mply.io/gGHdSEbF7o4",
+            "views": 0,
+            "time": 1798060252
+        },
+        "6b2c38cb35658": {
+            "id": "6b2c38cb35658",
+            "date": "2026-12-23",
+            "name": "Match Masters Bonus",
+            "game": "Match Masters",
+            "type": "mat masters",
+            "number": 0,
+            "url": "https://launch.matchmasters.com/l/p/qNp5wbtVL3o",
+            "views": 0,
+            "time": 1798060235
+        },
+        "6b2c38c4d5b78": {
+            "id": "6b2c38c4d5b78",
+            "date": "2026-12-23",
+            "name": "Bingo Blitz Bonus",
+            "game": "Bingo Blitz",
+            "type": "other",
+            "number": 10,
+            "url": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=c5445da1021621326c3bda5d67dbf00e2c9a097cedf2774bdd5ee53464ae7c01",
+            "views": 0,
+            "time": 1798060228
+        },
         "6b2c00a2cc986": {
             "id": "6b2c00a2cc986",
             "date": "2026-12-23",
