@@ -1,5 +1,38 @@
 {
     "links": {
+        "6b2d106471276": {
+            "id": "6b2d106471276",
+            "date": "2026-12-24",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 10,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/S8bVwnr6_TWI",
+            "views": 0,
+            "time": 1798115428
+        },
+        "6b2cfdae74c729.69188881": {
+            "id": "6b2cfdae74c729.69188881",
+            "date": "2026-12-24",
+            "name": "Family Island Bonus",
+            "game": "Family Island",
+            "type": "energy",
+            "number": 0,
+            "url": "https://thefamilyisland.com/4DdWdWP",
+            "views": 0,
+            "time": 1798110639
+        },
+        "6b2cfdae263d16.51844274": {
+            "id": "6b2cfdae263d16.51844274",
+            "date": "2026-12-24",
+            "name": "Family Island Bonus",
+            "game": "Family Island",
+            "type": "energy",
+            "number": 0,
+            "url": "https://thefamilyisland.com/4ldumiV",
+            "views": 0,
+            "time": 1798110638
+        },
         "6b2cf45d86eed": {
             "id": "6b2cf45d86eed",
             "date": "2026-12-24",
