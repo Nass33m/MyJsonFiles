@@ -1,5 +1,49 @@
 {
     "links": {
+        "6b3146c1a6d85": {
+            "id": "6b3146c1a6d85",
+            "date": "2026-12-27",
+            "name": "CM Board Adventure Bonus",
+            "game": "CM Board Adventure",
+            "type": "energy",
+            "number": 0,
+            "url": "https://cmboard.co/3W4maHm",
+            "views": 0,
+            "time": 1798391489
+        },
+        "6b3146992d522": {
+            "id": "6b3146992d522",
+            "date": "2026-12-27",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 25,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/XfvHx85Q_FCB",
+            "views": 0,
+            "time": 1798391449
+        },
+        "6b313877bea5b9.06123051": {
+            "id": "6b313877bea5b9.06123051",
+            "date": "2026-12-27",
+            "name": "Family Island Bonus",
+            "game": "Family Island",
+            "type": "energy",
+            "number": 0,
+            "url": "https://thefamilyisland.com/4jWgzeo",
+            "views": 0,
+            "time": 1798387832
+        },
+        "6b3138776a36a1.08364978": {
+            "id": "6b3138776a36a1.08364978",
+            "date": "2026-12-27",
+            "name": "Family Island Bonus",
+            "game": "Family Island",
+            "type": "energy",
+            "number": 0,
+            "url": "https://thefamilyisland.com/4klzS1S",
+            "views": 0,
+            "time": 1798387831
+        },
         "6b31212bd0ca1": {
             "id": "6b31212bd0ca1",
             "date": "2026-12-27",
