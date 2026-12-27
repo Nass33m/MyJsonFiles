@@ -1,5 +1,27 @@
 {
     "links": {
+        "6b31212bd0ca1": {
+            "id": "6b31212bd0ca1",
+            "date": "2026-12-27",
+            "name": "Monopoly Go Bonus",
+            "game": "Monopoly Go",
+            "type": "dice",
+            "number": 50,
+            "url": "https://mply.io/Nx_axc1qGBs",
+            "views": 0,
+            "time": 1798381867
+        },
+        "6b31210d3fddc": {
+            "id": "6b31210d3fddc",
+            "date": "2026-12-27",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 20,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/pVRJzHDq_WA",
+            "views": 0,
+            "time": 1798381837
+        },
         "6b3104f8525de": {
             "id": "6b3104f8525de",
             "date": "2026-12-27",
