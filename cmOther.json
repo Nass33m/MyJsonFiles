@@ -1,5 +1,38 @@
 {
     "links": {
+        "6b32d04fdda6f": {
+            "id": "6b32d04fdda6f",
+            "date": "2026-12-28",
+            "name": "Monopoly Go Bonus",
+            "game": "Monopoly Go",
+            "type": "dice",
+            "number": 60,
+            "url": "https://mply.io/1ix4SPNWXdI",
+            "views": 0,
+            "time": 1798492239
+        },
+        "6b32d0393468b": {
+            "id": "6b32d0393468b",
+            "date": "2026-12-28",
+            "name": "Bingo Blitz Bonus",
+            "game": "Bingo Blitz",
+            "type": "other",
+            "number": 10,
+            "url": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=ad7729397e331aab37bd1a6e7322a285576ea618f2375a80325992e56094d630",
+            "views": 0,
+            "time": 1798492217
+        },
+        "6b32d036ca25e": {
+            "id": "6b32d036ca25e",
+            "date": "2026-12-28",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 20,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/Fdz7vRkP_FCB",
+            "views": 0,
+            "time": 1798492214
+        },
         "6b3289f798d3c4.38093819": {
             "id": "6b3289f798d3c4.38093819",
             "date": "2026-12-28",
