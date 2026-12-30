@@ -1,5 +1,49 @@
 {
     "links": {
+        "6b35737813a8d": {
+            "id": "6b35737813a8d",
+            "date": "2026-12-30",
+            "name": "Piggy Go Bonus",
+            "game": "Piggy Go",
+            "type": "dice",
+            "number": 10,
+            "url": "https://piggygo-jy.forevernine.com/fanpage?code=JJCITCS7&channel=4",
+            "views": 0,
+            "time": 1798665080
+        },
+        "6b3573759c63b": {
+            "id": "6b3573759c63b",
+            "date": "2026-12-30",
+            "name": "Monopoly Go Bonus",
+            "game": "Monopoly Go",
+            "type": "dice",
+            "number": 25,
+            "url": "https://mply.io/nLYBEVBEn-E",
+            "views": 0,
+            "time": 1798665077
+        },
+        "6b3573621d6ce": {
+            "id": "6b3573621d6ce",
+            "date": "2026-12-30",
+            "name": "Match Masters Bonus",
+            "game": "Match Masters",
+            "type": "mat masters",
+            "number": 0,
+            "url": "https://launch.matchmasters.com/l/p/s5dQnuKFEAE",
+            "views": 0,
+            "time": 1798665058
+        },
+        "6b35735946edd": {
+            "id": "6b35735946edd",
+            "date": "2026-12-30",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 25,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/g6lcZmtp_EMAIL",
+            "views": 0,
+            "time": 1798665049
+        },
         "6b353b03452c5": {
             "id": "6b353b03452c5",
             "date": "2026-12-30",
