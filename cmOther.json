@@ -1,5 +1,38 @@
 {
     "links": {
+        "6b36c4e454b25": {
+            "id": "6b36c4e454b25",
+            "date": "2026-12-31",
+            "name": "Monopoly Go Bonus",
+            "game": "Monopoly Go",
+            "type": "dice",
+            "number": 25,
+            "url": "https://mply.io/qvkJsxBJ6ec",
+            "views": 0,
+            "time": 1798751460
+        },
+        "6b36c4d1464dd": {
+            "id": "6b36c4d1464dd",
+            "date": "2026-12-31",
+            "name": "Match Masters Bonus",
+            "game": "Match Masters",
+            "type": "mat masters",
+            "number": 0,
+            "url": "https://launch.matchmasters.com/l/p/WoyxswBIn2s",
+            "views": 0,
+            "time": 1798751441
+        },
+        "6b36c4c8c1ea8": {
+            "id": "6b36c4c8c1ea8",
+            "date": "2026-12-31",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 20,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/UsefrEt0_WA",
+            "views": 0,
+            "time": 1798751432
+        },
         "6b367e88ea1af3.51681447": {
             "id": "6b367e88ea1af3.51681447",
             "date": "2026-12-31",
