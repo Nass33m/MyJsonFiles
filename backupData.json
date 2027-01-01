@@ -1,5 +1,16 @@
 {
     "links": {
+        "6b37480c520ae": {
+            "date": "2027-01-01",
+            "id": "6b37480c520ae",
+            "name": "Upto 200 Spins",
+            "game": "Coin Master",
+            "type": "spins",
+            "number": 200,
+            "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiJlM2Q3ZmZhZS1lOTliLTQzNGUtOTkwMy1lYmRiNzQ3MDg0ZGQiLCJleHAiOm51bGx9.H23lY4_7LCKQkqU5d_yubYLxo7sagdEZb5tjHq68HgzNfx3H0wSy9ceBnEZdmi86g_O3nr8dSI6YGH7R_WRcAA",
+            "views": 0,
+            "time": 1798785036
+        },
         "6b373a053f64f": {
             "date": "2027-01-01",
             "id": "6b373a053f64f",
@@ -472,50 +483,6 @@
             "url": "https:\/\/coinmaster.onelink.me\/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_CHATBuUeaJJ_20261229&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=CHATB&af_ad=levvvel.com",
             "views": 0,
             "time": 1798527645
-        },
-        "6b33536dbc3c5": {
-            "date": "2026-12-29",
-            "id": "6b33536dbc3c5",
-            "name": "150 Spins",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 150,
-            "url": "https:\/\/coinmaster.onelink.me\/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_FCBzJUuVb_20261229&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=FCB&af_ad=lm.facebook.com",
-            "views": 0,
-            "time": 1798525807
-        },
-        "6b33536dbc30c": {
-            "date": "2026-12-29",
-            "id": "6b33536dbc30c",
-            "name": "150 Spins",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 150,
-            "url": "https:\/\/coinmaster.onelink.me\/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_FCBzvQaLQ_20261229&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=FCB&af_ad=lm.facebook.com",
-            "views": 0,
-            "time": 1798525806
-        },
-        "6b33536dbc1ef": {
-            "date": "2026-12-29",
-            "id": "6b33536dbc1ef",
-            "name": "150 Spins",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 150,
-            "url": "https:\/\/coinmaster.onelink.me\/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_WATSDPyMmX_20261229&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=no_source&af_ad=levvvel.com",
-            "views": 0,
-            "time": 1798525805
-        },
-        "6b334c93cb1f7": {
-            "date": "2026-12-29",
-            "id": "6b334c93cb1f7",
-            "name": "Random Bonus Rewards",
-            "game": "Coin Master",
-            "type": "spins",
-            "number": 0,
-            "url": "https:\/\/rewardsmasterapp.com\/rewards.php\/reward=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJjaWQiOiI2Y2YxYjI2MS0zMGMwLTQ4ZjctOTk1MS04Nzc5ZDdhMTQyODIiLCJleHAiOm51bGx9.qp4zlD-dygoFYtkiWxGCaVXdSinZTEytMc5BzTOsXpRLD00lmi3d3yazBKDO5mUGxfMAD_0WJB4gOzUCUeiaDg",
-            "views": 0,
-            "time": 1798524051
         }
     }
 }
