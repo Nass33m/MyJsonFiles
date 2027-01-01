@@ -1,5 +1,16 @@
 {
     "links": {
+        "6b37b896cdf54": {
+            "id": "6b37b896cdf54",
+            "date": "2027-01-01",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 20,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/UsefrLv0_WA",
+            "views": 0,
+            "time": 1798813846
+        },
         "6b378075ae317": {
             "id": "6b378075ae317",
             "date": "2027-01-01",
