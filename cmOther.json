@@ -1,5 +1,38 @@
 {
     "links": {
+        "6b378075ae317": {
+            "id": "6b378075ae317",
+            "date": "2027-01-01",
+            "name": "Piggy Go Bonus",
+            "game": "Piggy Go",
+            "type": "dice",
+            "number": 10,
+            "url": "https://piggygo-jy.forevernine.com/fanpage?code=9UB6NDGI&channel=4",
+            "views": 0,
+            "time": 1798799477
+        },
+        "6b378056e85b0": {
+            "id": "6b378056e85b0",
+            "date": "2027-01-01",
+            "name": "Bingo Blitz Bonus",
+            "game": "Bingo Blitz",
+            "type": "other",
+            "number": 10,
+            "url": "https://bingo-app-dsa.playtika.com/bingo2-v2-bingoblitz/incentive/?incentive=4990bc5465e226531d787520dad11832fd96f1248e41ba67b77f66f2344e5b7c",
+            "views": 0,
+            "time": 1798799446
+        },
+        "6b378054904df": {
+            "id": "6b378054904df",
+            "date": "2027-01-01",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 20,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/UsefrLsg_WA",
+            "views": 0,
+            "time": 1798799444
+        },
         "6b36c4e454b25": {
             "id": "6b36c4e454b25",
             "date": "2026-12-31",
@@ -362,116 +395,6 @@
             "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/rWcdJxLe_FCB",
             "views": 0,
             "time": 1798626625
-        },
-        "6b3421e15365b": {
-            "id": "6b3421e15365b",
-            "date": "2026-12-29",
-            "name": "Monopoly Go Bonus",
-            "game": "Monopoly Go",
-            "type": "dice",
-            "number": 25,
-            "url": "https://mply.io/3wwkb1Go734",
-            "views": 0,
-            "time": 1798578657
-        },
-        "6b33e9a601372": {
-            "id": "6b33e9a601372",
-            "date": "2026-12-29",
-            "name": "Piggy Go Bonus",
-            "game": "Piggy Go",
-            "type": "dice",
-            "number": 10,
-            "url": "https://piggygo-jy.forevernine.com/fanpage?code=HEOV2WF8&channel=4",
-            "views": 0,
-            "time": 1798564262
-        },
-        "6b33e9a35318b": {
-            "id": "6b33e9a35318b",
-            "date": "2026-12-29",
-            "name": "Monopoly Go Bonus",
-            "game": "Monopoly Go",
-            "type": "dice",
-            "number": 75,
-            "url": "https://mply.io/v88HHtjEYmk",
-            "views": 0,
-            "time": 1798564259
-        },
-        "6b33e98d18319": {
-            "id": "6b33e98d18319",
-            "date": "2026-12-29",
-            "name": "Match Masters Bonus",
-            "game": "Match Masters",
-            "type": "mat masters",
-            "number": 0,
-            "url": "https://launch.matchmasters.com/l/p/jTctspO3ZIM",
-            "views": 0,
-            "time": 1798564237
-        },
-        "6b33e9846da45": {
-            "id": "6b33e9846da45",
-            "date": "2026-12-29",
-            "name": "Travel Town Bonus",
-            "game": "Travel Town",
-            "type": "energy",
-            "number": 20,
-            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/zmYwDXO9_WA",
-            "views": 0,
-            "time": 1798564228
-        },
-        "6b339516d21226.85471358": {
-            "id": "6b339516d21226.85471358",
-            "date": "2026-12-29",
-            "name": "Family Island Bonus",
-            "game": "Family Island",
-            "type": "energy",
-            "number": 0,
-            "url": "https://thefamilyisland.com/4jKH2g4",
-            "views": 0,
-            "time": 1798542615
-        },
-        "6b339516980b20.20776047": {
-            "id": "6b339516980b20.20776047",
-            "date": "2026-12-29",
-            "name": "Family Island Bonus",
-            "game": "Family Island",
-            "type": "energy",
-            "number": 0,
-            "url": "https://thefamilyisland.com/4jUUYTo",
-            "views": 0,
-            "time": 1798542614
-        },
-        "6b339515b97f35.05603336": {
-            "id": "6b339515b97f35.05603336",
-            "date": "2026-12-29",
-            "name": "Family Island Bonus",
-            "game": "Family Island",
-            "type": "energy",
-            "number": 0,
-            "url": "https://thefamilyisland.com/4liuy0e",
-            "views": 0,
-            "time": 1798542613
-        },
-        "6b338bdcb67a2": {
-            "id": "6b338bdcb67a2",
-            "date": "2026-12-29",
-            "name": "CM Board Adventure Bonus",
-            "game": "CM Board Adventure",
-            "type": "energy",
-            "number": 0,
-            "url": "https://cmboard.co/4k78F1E",
-            "views": 0,
-            "time": 1798540252
-        },
-        "6b338bb1f2dc1": {
-            "id": "6b338bb1f2dc1",
-            "date": "2026-12-29",
-            "name": "Travel Town Bonus",
-            "game": "Travel Town",
-            "type": "energy",
-            "number": 20,
-            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/Fdz7vRcH_FCB",
-            "views": 0,
-            "time": 1798540209
         }
     }
 }
