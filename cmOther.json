@@ -1,5 +1,38 @@
 {
     "links": {
+        "6b38ee26c6d0e": {
+            "id": "6b38ee26c6d0e",
+            "date": "2027-01-02",
+            "name": "Piggy Go Bonus",
+            "game": "Piggy Go",
+            "type": "dice",
+            "number": 10,
+            "url": "https://piggygo-jy.forevernine.com/fanpage?code=Z5D059XG&channel=4",
+            "views": 0,
+            "time": 1798893094
+        },
+        "6b38ee01918f5": {
+            "id": "6b38ee01918f5",
+            "date": "2027-01-02",
+            "name": "Match Masters Bonus",
+            "game": "Match Masters",
+            "type": "mat masters",
+            "number": 0,
+            "url": "https://launch.matchmasters.com/l/p/7gyqoEJ-7sA",
+            "views": 0,
+            "time": 1798893057
+        },
+        "6b38edf937b25": {
+            "id": "6b38edf937b25",
+            "date": "2027-01-02",
+            "name": "Travel Town Bonus",
+            "game": "Travel Town",
+            "type": "energy",
+            "number": 20,
+            "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/9xopVK7K_TWI",
+            "views": 0,
+            "time": 1798893049
+        },
         "6b38eac760e722.74617370": {
             "id": "6b38eac760e722.74617370",
             "date": "2027-01-02",
